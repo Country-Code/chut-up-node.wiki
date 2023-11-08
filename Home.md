@@ -5,4 +5,6 @@
 - ul
 1. ol
 2. ol
-`console.log("test")`
+```javascript
+console.log("test")
+```

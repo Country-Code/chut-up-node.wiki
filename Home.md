@@ -4,10 +4,10 @@
 ### developement
 * base url:
 ```javascript
-const = "https://shut-up-dev.onrender.com"
+const baseUrl = "https://shut-up-dev.onrender.com"
 ```
 ### production
 * base url:
 ```javascript
-const = "https://shut-up-prod.onrender.com"
+const baseUrl = "https://shut-up-prod.onrender.com"
 ```

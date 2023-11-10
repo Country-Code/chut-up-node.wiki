@@ -102,3 +102,40 @@ Response:
 > > >     "status": "KO"
 > > > }
 > > > ```
+### Get Profile
+URL: GET /profile
+Description: get the current user data.
+Request headers: `authorization: Bearer <jwt>`
+Response:
+>onSuccess:
+>>* http status : 200
+>>* body : 
+> > > ```json
+> > >     "user": {
+> > >         "_id": "string",
+> > >         "fullname": "string",
+> > >         "email": "string",
+> > >         "isAdmin": "boolean",
+> > >         "image": "string"
+> > >     },
+> > >     "token": "jwt-data"
+> > > ```
+>onError:
+>>case 1 : client with the id in the provided jwt doesn't exist!
+>>>* http status : 404
+>>>* body : 
+> > > ```json
+> > > {
+> > >     "message": "The user not found!",
+> > >     "status": "KO"
+> > > }
+> > > ```
+>>case 2 : other error
+>>>* http status : 404
+>>>* body : 
+> > > ```json
+> > > {
+> > >     "message": "<the occured error message>",
+> > >     "status": "KO"
+> > > }
+> > > ```

@@ -1,4 +1,4 @@
-### Base URL:
+### User Base URL :
 * `/api/users`
 ***
 ### Register User

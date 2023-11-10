@@ -1,25 +1,25 @@
 # Fields
-## fullname
+### fullname
 * required: true
 * minLength: 2
 * maxLength: 20
 
-## email
+### email
 * type: String
 * required: true
 * unique: true
 * match: /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-## password
+### password
 * type: String
 * required: true
 * minlength: 2
 
-## image
+### image
 * type: String
 * default: https://icon-library.com/images/anonymous-avatar-icon/anonymous-avatar-icon-25.jpg
 
-## isAdmin
+### isAdmin
 * type: Boolean,
 * default: false
 * matching: 1 => true; otherwise => false

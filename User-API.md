@@ -1,6 +1,4 @@
-# User API
-
-Base URL: `/api/user`
+### Base URL: `/api/user`
 ***
 ### Register User
 - URL: `POST /`

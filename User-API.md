@@ -68,6 +68,7 @@ Response:
 > > > > }
 > > > > ```
 ***
+### Login User
 URL: POST /login
 Description: User login.
 Request Body:

@@ -1,10 +1,8 @@
 # User API
 
 Base URL: `/api/user`
-
-### Register User
 ***
-
+### Register User
 - URL: `POST /`
 - Description: Register a new user.
 - Request Body:
@@ -69,7 +67,7 @@ Response:
 > > > >     "status": "KO"
 > > > > }
 > > > > ```
-
+***
 URL: POST /login
 Description: User login.
 Request Body:
@@ -104,7 +102,3 @@ Response:
 > > >     "status": "KO"
 > > > }
 > > > ```
-
-***
-ff
-***

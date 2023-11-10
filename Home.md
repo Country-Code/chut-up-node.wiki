@@ -2,6 +2,7 @@
 
 ## Enviroments
 ### developement
-* base url: `https://shut-up-dev.onrender.com`
+* base url:
+```javascript const = "https://shut-up-dev.onrender.com"```
 ### production
 * base url: `https://shut-up-prod.onrender.com`

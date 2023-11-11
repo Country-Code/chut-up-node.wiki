@@ -139,3 +139,15 @@ Response:
 > > >     "status": "KO"
 > > > }
 > > > ```
+
+### Edit Profile
+URL: PUT /profile
+Description: edit the current user data.
+Request headers: `authorization: Bearer <jwt>`
+Response : see Get profile. is similar.
+
+### Delete Profile
+URL: DELETE /profile
+Description: delete the current user from the DB.
+Request headers: `authorization: Bearer <jwt>`
+Response : see Edit profile. is similar.

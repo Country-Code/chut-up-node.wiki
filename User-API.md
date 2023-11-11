@@ -151,3 +151,10 @@ URL: DELETE /profile
 Description: delete the current user from the DB.
 Request headers: `authorization: Bearer <jwt>`
 Response : see Edit profile. is similar.
+
+
+### Get all users
+URL: get /profile
+Description: delete the current user from the DB.
+Request headers: `authorization: Bearer <jwt>`
+Response : see Edit profile. is similar.

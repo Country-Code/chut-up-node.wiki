@@ -103,6 +103,7 @@ Response:
 > > >     "status": "KO"
 > > > }
 > > > ```
+***
 
 ### Forgot Password
 - URL: POST /password-forgoten
@@ -143,6 +144,7 @@ Response:
 > > >     "status": "KO"
 > > > }
 > > > ```
+***
 
 ### Reset password
 - URL: POST /reset-password

@@ -15,7 +15,7 @@
 > > >         "_id": "string",
 > > >         "fullname": "string",
 > > >         "email": "string",
-> > >         "isAdmin": "boolean",
+> > >         "roles": ["string"],
 > > >         "image": "string"
 > > >     },
 > > >     "token": "jwt-data"

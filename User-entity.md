@@ -19,8 +19,8 @@
 * type: String
 * default: https://icon-library.com/images/anonymous-avatar-icon/anonymous-avatar-icon-25.jpg
 
-### isAdmin
-* type: Boolean,
-* default: false
-* matching: 1 => true; otherwise => false
+### roles
+* type: array,
+* default: ["user]
+* enum: "user", "admin", "super-admin"
 

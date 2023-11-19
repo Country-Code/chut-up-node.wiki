@@ -10,7 +10,7 @@
 >     "fullname": "string",
 >     "email": "string",
 >     "password": "string",
->     "isAdmin": "boolean-opt",
+>     "roles": "array-opt",
 >     "image": "string-opt"
 >   }
 > ```
@@ -24,7 +24,7 @@ Response:
 > > >         "fullname": "string",
 > > >         "email": "string",
 > > >         "password": "string",
-> > >         "isAdmin": "boolean",
+> > >         "roles": ["string"],
 > > >         "image": "string"
 > > >     },
 > > >     "token": "jwt-data"
@@ -88,7 +88,7 @@ Response:
 > > >         "fullname": "string",
 > > >         "email": "string",
 > > >         "password": "string",
-> > >         "isAdmin": "boolean",
+> > >         "roles": ["string"],
 > > >         "image": "string"
 > > >     },
 > > >     "token": "jwt-data"

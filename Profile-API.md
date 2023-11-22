@@ -1,9 +1,9 @@
-### User Base URL :
-* `/api/users`
+### Profile Base URL :
+* `/api/profile`
 ***
 
 ### Get Profile
-- URL: GET /profile
+- URL: GET /
 - Description: get the current user data.
 - Request headers: `authorization: Bearer <jwt>`
 - Response:
@@ -42,21 +42,15 @@
 ***
 
 ### Edit Profile
-- URL: PUT /profile
+- URL: PUT /
 - Description: edit the current user data.
 - Request headers: `authorization: Bearer <jwt>`
 - Response : see Get profile. is similar.
 ***
 
 ### Delete Profile
-- URL: DELETE /profile
+- URL: DELETE /
 - Description: delete the current user from the DB.
 - Request headers: `authorization: Bearer <jwt>`
 - Response : see Edit profile. is similar.
 ***
-
-### Get all users
-- URL: get /
-- Description: retrieve the hole list of user from the DB.
-- Request headers: `authorization: Bearer <jwt>`
-- Response : see Get profile. is similar.

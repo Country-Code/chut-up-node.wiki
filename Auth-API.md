@@ -2,7 +2,7 @@
 * `/api/auth`
 ***
 ### Register User
-- URL: `POST /`
+- URL: `POST /register`
 - Description: Register a new user.
 - Request Body:
 > ```json
